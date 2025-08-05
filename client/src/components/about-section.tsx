@@ -1,9 +1,9 @@
 export default function AboutSection() {
   return (
-    <section id="about" className="py-20 bg-gradient-to-br from-white to-[#f7b2ad]/5">
+    <section id="about" className="py-20 bg-gradient-to-br from-black to-[#333232]/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-[#333232] mb-4">About Me</h2>
+          <h2 className="text-4xl font-bold text-white mb-4">About Me</h2>
           <div className="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
         </div>
         <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -17,20 +17,20 @@ export default function AboutSection() {
           </div>
           <div className="order-1 lg:order-2">
             <h3 className="text-3xl font-bold mb-6 gradient-text">Computer Engineer & Full-Stack Developer</h3>
-            <p className="text-[#333232]/80 leading-relaxed mb-6 text-lg">
+            <p className="text-gray-300 leading-relaxed mb-6 text-lg">
               I'm a passionate software engineer currently working at FullCircle Technologies, a US-based startup, where I develop full-stack applications using cutting-edge technologies. With expertise in TypeScript, React, Node.js, and GenAI, I create scalable solutions that make a real impact.
             </p>
-            <p className="text-[#333232]/80 leading-relaxed mb-8 text-lg">
+            <p className="text-gray-300 leading-relaxed mb-8 text-lg">
               My journey in competitive programming has shaped my problem-solving skills, achieving a 4-star rating on CodeChef and maintaining strong performance on LeetCode. I'm passionate about leveraging technology to build innovative solutions.
             </p>
             <div className="grid grid-cols-2 gap-6">
-              <div className="text-center p-6 bg-white rounded-2xl shadow-lg border border-[#f7b2ad]/20 card-hover">
-                <div className="text-3xl font-bold text-[#333232] mb-2" data-testid="text-experience-years">2+</div>
-                <div className="text-[#f7b2ad] font-medium">Years Experience</div>
+              <div className="text-center p-6 bg-[#333232] rounded-2xl shadow-lg border border-[#f7b2ad]/20 card-hover">
+                <div className="text-3xl font-bold text-[#f7b2ad] mb-2" data-testid="text-experience-years">2+</div>
+                <div className="text-gray-300 font-medium">Years Experience</div>
               </div>
-              <div className="text-center p-6 bg-white rounded-2xl shadow-lg border border-[#f7b2ad]/20 card-hover">
-                <div className="text-3xl font-bold text-[#333232] mb-2" data-testid="text-projects-count">15+</div>
-                <div className="text-[#f7b2ad] font-medium">Projects Completed</div>
+              <div className="text-center p-6 bg-[#333232] rounded-2xl shadow-lg border border-[#f7b2ad]/20 card-hover">
+                <div className="text-3xl font-bold text-[#f7b2ad] mb-2" data-testid="text-projects-count">15+</div>
+                <div className="text-gray-300 font-medium">Projects Completed</div>
               </div>
             </div>
           </div>

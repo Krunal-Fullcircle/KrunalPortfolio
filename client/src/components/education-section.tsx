@@ -3,10 +3,10 @@ import { education } from "@/lib/data";
 
 export default function EducationSection() {
   return (
-    <section className="py-20 bg-gradient-to-br from-[#f7b2ad]/5 to-white">
+    <section className="py-20 bg-gradient-to-br from-[#333232]/20 to-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-[#333232] mb-4">Education</h2>
+          <h2 className="text-4xl font-bold text-white mb-4">Education</h2>
           <div className="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
         </div>
         <div className="space-y-8">

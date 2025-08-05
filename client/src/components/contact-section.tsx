@@ -64,12 +64,12 @@ export default function ContactSection() {
   ];
 
   return (
-    <section id="contact" className="py-20 bg-gradient-to-br from-white to-[#f7b2ad]/5">
+    <section id="contact" className="py-20 bg-gradient-to-br from-[#333232]/20 to-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-[#333232] mb-4">Get In Touch</h2>
+          <h2 className="text-4xl font-bold text-white mb-4">Get In Touch</h2>
           <div className="w-24 h-1 gradient-bg mx-auto mb-6 rounded-full"></div>
-          <p className="text-xl text-[#333232]/80 max-w-2xl mx-auto font-medium">
+          <p className="text-xl text-gray-300 max-w-2xl mx-auto font-medium">
             I'm always open to discussing new opportunities, innovative projects, or just connecting with fellow developers!
           </p>
         </div>
@@ -79,21 +79,21 @@ export default function ContactSection() {
             <div className="space-y-6">
               {contactItems.map((item) => (
                 <div key={item.title} className="flex items-center">
-                  <div className={`w-12 h-12 ${item.color === 'bg-primary' ? 'bg-[#333232]' : item.color === 'bg-secondary' ? 'coral-gradient' : 'bg-[#f7b2ad]'} rounded-full flex items-center justify-center mr-4`}>
-                    <item.icon className="h-6 w-6 text-white" />
+                  <div className={`w-12 h-12 ${item.color === 'bg-primary' ? 'bg-[#f7b2ad]' : item.color === 'bg-secondary' ? 'bg-[#333232]' : 'bg-[#f7b2ad]'} rounded-full flex items-center justify-center mr-4`}>
+                    <item.icon className="h-6 w-6 text-black" />
                   </div>
                   <div>
-                    <h4 className="text-lg font-bold text-[#333232]">{item.title}</h4>
+                    <h4 className="text-lg font-bold text-white">{item.title}</h4>
                     {item.href.startsWith('mailto:') || item.href.startsWith('tel:') ? (
                       <a 
                         href={item.href} 
-                        className="text-[#333232]/70 hover:text-[#f7b2ad] transition-colors font-medium"
+                        className="text-gray-300 hover:text-[#f7b2ad] transition-colors font-medium"
                         data-testid={`link-${item.title.toLowerCase()}`}
                       >
                         {item.value}
                       </a>
                     ) : (
-                      <span className="text-[#333232]/70 font-medium">{item.value}</span>
+                      <span className="text-gray-300 font-medium">{item.value}</span>
                     )}
                   </div>
                 </div>
@@ -101,7 +101,7 @@ export default function ContactSection() {
             </div>
             
             <div className="mt-8">
-              <h4 className="text-lg font-bold text-[#333232] mb-4">Connect with me</h4>
+              <h4 className="text-lg font-bold text-white mb-4">Connect with me</h4>
               <div className="flex space-x-4">
                 {socialLinks.map((link) => (
                   <a

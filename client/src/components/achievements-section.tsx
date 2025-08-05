@@ -6,10 +6,10 @@ import { achievements } from "@/lib/data";
 
 export default function AchievementsSection() {
   return (
-    <section id="achievements" className="py-20 bg-gradient-to-br from-white to-[#f7b2ad]/5">
+    <section id="achievements" className="py-20 bg-gradient-to-br from-black to-[#333232]/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-[#333232] mb-4">Achievements & Competitive Programming</h2>
+          <h2 className="text-4xl font-bold text-white mb-4">Achievements & Competitive Programming</h2>
           <div className="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
         </div>
         

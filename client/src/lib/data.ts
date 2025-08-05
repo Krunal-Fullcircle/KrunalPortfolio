@@ -1,5 +1,5 @@
 export const personalInfo = {
-  name: "Krunal Bharatbhai Pabari",
+  name: "Krunal Pabari",
   email: "krunalpabari11@gmail.com",
   phone: "+91-7201034608",
   location: "Gujarat, India",

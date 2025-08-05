@@ -19,7 +19,7 @@ export default function HeroSection() {
         <div className="flex flex-col lg:flex-row items-center justify-between">
           <div className="lg:w-1/2 text-center lg:text-left mb-10 lg:mb-0">
             <h1 className="text-5xl lg:text-6xl font-bold mb-6 animate-fade-in">
-              Krunal Bharatbhai <span className="text-[#f7b2ad]">Pabari</span>
+              Krunal <span className="text-[#f7b2ad]">Pabari</span>
             </h1>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100 animate-slide-up opacity-90">
               Software Engineer specializing in Full-Stack Development, GenAI, and Competitive Programming

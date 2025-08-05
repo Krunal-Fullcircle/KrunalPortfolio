@@ -32,7 +32,7 @@ export default function Navigation() {
   ];
 
   return (
-    <nav className={`fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 transition-all ${isScrolled ? 'shadow-lg border-b border-[#f7b2ad]/20' : 'shadow-sm'}`}>
+    <nav className={`fixed top-0 w-full bg-black/95 backdrop-blur-md z-50 transition-all ${isScrolled ? 'shadow-lg border-b border-[#f7b2ad]/20' : 'shadow-sm'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           <div 
@@ -49,7 +49,7 @@ export default function Navigation() {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-[#333232] hover:text-[#f7b2ad] transition-all duration-300 font-medium relative group"
+                className="text-white hover:text-[#f7b2ad] transition-all duration-300 font-medium relative group"
                 data-testid={`nav-${item.id}`}
               >
                 {item.label}
@@ -61,7 +61,7 @@ export default function Navigation() {
           {/* Mobile Navigation */}
           <Sheet>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className="md:hidden text-[#333232]" data-testid="menu-toggle">
+              <Button variant="ghost" size="icon" className="md:hidden text-white" data-testid="menu-toggle">
                 <Menu className="h-6 w-6" />
               </Button>
             </SheetTrigger>
@@ -71,7 +71,7 @@ export default function Navigation() {
                   <button
                     key={item.id}
                     onClick={() => scrollToSection(item.id)}
-                    className="text-left text-[#333232] hover:text-[#f7b2ad] transition-colors py-3 font-medium"
+                    className="text-left text-white hover:text-[#f7b2ad] transition-colors py-3 font-medium"
                     data-testid={`mobile-nav-${item.id}`}
                   >
                     {item.label}
