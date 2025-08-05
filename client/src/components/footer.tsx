@@ -26,13 +26,13 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-gray-900 text-white py-12">
+    <footer className="bg-[#333232] text-white py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          <div className="text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent mb-4">
+          <div className="text-3xl font-bold gradient-text mb-4">
             Krunal Pabari
           </div>
-          <p className="text-gray-400 mb-6">
+          <p className="text-[#f7b2ad] mb-6 font-medium">
             Building the future with code, one project at a time.
           </p>
           <div className="flex justify-center space-x-6 mb-8">
@@ -42,15 +42,15 @@ export default function Footer() {
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-white transition-colors"
+                className="text-white/70 hover:text-[#f7b2ad] transition-all duration-300 transform hover:scale-110"
                 data-testid={link.testId}
               >
                 <link.icon className="h-8 w-8" />
               </a>
             ))}
           </div>
-          <div className="border-t border-gray-800 pt-8">
-            <p className="text-gray-400">
+          <div className="border-t border-[#f7b2ad]/20 pt-8">
+            <p className="text-white/70">
               © 2025 Krunal Pabari. All rights reserved.
             </p>
           </div>

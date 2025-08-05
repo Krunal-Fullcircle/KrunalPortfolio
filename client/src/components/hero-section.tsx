@@ -19,15 +19,15 @@ export default function HeroSection() {
         <div className="flex flex-col lg:flex-row items-center justify-between">
           <div className="lg:w-1/2 text-center lg:text-left mb-10 lg:mb-0">
             <h1 className="text-5xl lg:text-6xl font-bold mb-6 animate-fade-in">
-              Krunal Bharatbhai <span className="text-yellow-300">Pabari</span>
+              Krunal Bharatbhai <span className="text-[#f7b2ad]">Pabari</span>
             </h1>
-            <p className="text-xl lg:text-2xl mb-8 text-gray-100 animate-slide-up">
+            <p className="text-xl lg:text-2xl mb-8 text-gray-100 animate-slide-up opacity-90">
               Software Engineer specializing in Full-Stack Development, GenAI, and Competitive Programming
             </p>
             <div className="flex flex-wrap justify-center lg:justify-start gap-4 mb-8">
               <Button 
                 size="lg" 
-                className="bg-white text-gray-800 hover:bg-gray-100"
+                className="coral-gradient text-[#333232] hover:bg-[#f5a3a1] font-semibold shadow-xl"
                 onClick={() => window.open(`mailto:${personalInfo.email}`, '_blank')}
                 data-testid="button-contact"
               >
@@ -37,7 +37,7 @@ export default function HeroSection() {
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="border-2 border-white text-white hover:bg-white hover:text-gray-800"
+                className="border-2 border-[#f7b2ad] text-[#f7b2ad] hover:bg-[#f7b2ad] hover:text-[#333232] font-semibold shadow-xl"
                 onClick={handleDownloadResume}
                 data-testid="button-download-resume"
               >
@@ -50,7 +50,7 @@ export default function HeroSection() {
                 href={personalInfo.linkedin} 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="text-white hover:text-yellow-300 transition-colors"
+                className="text-white hover:text-[#f7b2ad] transition-all duration-300 transform hover:scale-110"
                 data-testid="link-linkedin"
               >
                 <Linkedin className="h-8 w-8" />
@@ -59,7 +59,7 @@ export default function HeroSection() {
                 href={personalInfo.github} 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="text-white hover:text-yellow-300 transition-colors"
+                className="text-white hover:text-[#f7b2ad] transition-all duration-300 transform hover:scale-110"
                 data-testid="link-github"
               >
                 <Github className="h-8 w-8" />
@@ -68,7 +68,7 @@ export default function HeroSection() {
                 href={personalInfo.leetcode} 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="text-white hover:text-yellow-300 transition-colors"
+                className="text-white hover:text-[#f7b2ad] transition-all duration-300 transform hover:scale-110"
                 data-testid="link-leetcode"
               >
                 <Code className="h-8 w-8" />
@@ -77,7 +77,7 @@ export default function HeroSection() {
                 href={personalInfo.codechef} 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="text-white hover:text-yellow-300 transition-colors"
+                className="text-white hover:text-[#f7b2ad] transition-all duration-300 transform hover:scale-110"
                 data-testid="link-codechef"
               >
                 <Trophy className="h-8 w-8" />
@@ -85,14 +85,14 @@ export default function HeroSection() {
             </div>
           </div>
           <div className="lg:w-1/2 flex justify-center">
-            <div className="relative">
+            <div className="relative floating">
               <img 
                 src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800" 
                 alt="Professional software engineer portrait" 
-                className="w-80 h-80 object-cover rounded-full border-8 border-white shadow-2xl animate-bounce-slow"
+                className="w-80 h-80 object-cover rounded-full border-8 border-[#f7b2ad] shadow-2xl"
                 data-testid="img-profile"
               />
-              <div className="absolute -bottom-4 -right-4 bg-accent text-white p-4 rounded-full shadow-lg">
+              <div className="absolute -bottom-4 -right-4 coral-gradient text-[#333232] p-4 rounded-full shadow-xl">
                 <Code className="h-8 w-8" />
               </div>
             </div>
